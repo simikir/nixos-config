@@ -43,11 +43,6 @@ hl.bind("SUPER + CTRL + TAB", function()
         hl.dispatch(hl.dsp.focus({ monitor = "+1" }))
 end)
 
--- ** special workspaces (tbd)
--- example: scratchpad
--- hl.bind("SUPER + S",         hl.dsp.workspace.toggle_special("magic"))
--- hl.bind("SUPER + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
-
 -- * layout keybinds
 -- ** general layout stuff
 hl.bind("SUPER + SPACE", function ()
@@ -104,9 +99,6 @@ hl.bind("SUPER + SHIFT + left", hl.dsp.layout("swapcol l"))
 hl.bind("SUPER + SHIFT + right", hl.dsp.layout("swapcol r"))
 hl.bind("SUPER + P", hl.dsp.layout("promote"))
 
--- ** dwindle layout
--- hl.bind("SUPER + TODO", hl.dsp.layout("togglesplit"))
-
 -- ** monocle layout
 -- enable ALT + TAB & ALT + SHIFT + TAB only in monocle layout
 -- use SUPER + H/J/K/L in all other layouts (much less confusing this way)
@@ -114,7 +106,6 @@ hl.bind("ALT + TAB", layout_bind({monocle = hl.dsp.layout("cyclenext")}))
 hl.bind("ALT + SHIFT + TAB", layout_bind({monocle = hl.dsp.layout("cycleprev")}))
 
 -- * window keybinds
--- hl.bind("SUPER + P", hl.dsp.window.pseudo())
 hl.bind("SUPER + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind("SUPER + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind("SUPER + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))

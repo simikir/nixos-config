@@ -3,20 +3,8 @@ hl.config({
     general = {
         resize_on_border = true,
 
-        -- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
-        allow_tearing = false,
-
         layout = "scrolling",
     },
-
-    -- dwindle = {
-    --     preserve_split = true, -- You probably want this
-    --     force_split = 2,
-    -- },
-
-    -- master = {
-    --     new_status = "slave",
-    -- },
 
     scrolling = {
         wrap_focus = false,
@@ -28,10 +16,6 @@ hl.workspace_rule({
         workspace = "1",
         layout = "monocle",
 })
-
--- for i = 1, 8 do
---     hl.workspace_rule({ workspace = i, persistent = true })
--- end
 
 -- * window rules
 -- ** application workspace rules
