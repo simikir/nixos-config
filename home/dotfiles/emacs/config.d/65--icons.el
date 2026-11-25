@@ -54,6 +54,7 @@
             ("TODO" . ((lambda (tag) (svg-tag-make tag :radius 0 :face 'org-todo :inverse t))))
             ("POST" . ((lambda (tag) (svg-tag-make tag :radius 0 :face 'org-todo))))
             ("DONE" . ((lambda (tag) (svg-tag-make tag :radius 0 :face 'org-done :inverse t))))
+            ("TBD" . ((lambda (tag) (svg-tag-make tag :radius 0 :inverse t :face 'org-imminent-deadline))))
             ("\\[#A\\]" . ((lambda (tag) (svg-tag-make tag :radius 0 :inverse t :beg 2 :end -1 :face 'error))))
             ("\\[#B\\]" . ((lambda (tag) (svg-tag-make tag :radius 0 :inverse t :beg 2 :end -1 :face 'warning))))
             ("\\[#C\\]" . ((lambda (tag) (svg-tag-make tag :radius 0 :inverse t :beg 2 :end -1 :face 'org-todo))))

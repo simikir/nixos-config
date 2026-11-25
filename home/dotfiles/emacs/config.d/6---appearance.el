@@ -26,9 +26,11 @@
 ; * dashboard
 (use-package dashboard
   :demand t
+  :general (general-def-leader "r d" 'dashboard-open)
   :config
   (setq dashboard-items '((bookmarks . 15)))
   (setq dashboard-center-content t)
+
   (setq dashboard-startup-banner 'logo)
   (setq dashboard-banner-logo-png (expand-file-name (concat user-emacs-directory "logos/mac256.png")))
 
