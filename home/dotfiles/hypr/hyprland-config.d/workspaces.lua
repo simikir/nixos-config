@@ -1,3 +1,13 @@
+-- * cursor settings
+hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_SIZE", "24")
+
+hl.config({
+    cursor = {
+        persistent_warps = true,
+    }
+})
+
 -- * layout settings
 hl.config({
     general = {
