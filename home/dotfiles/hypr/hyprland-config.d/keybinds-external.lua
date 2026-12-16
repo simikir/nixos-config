@@ -21,6 +21,7 @@ hl.bind("SUPER + ALT + N", hl.dsp.exec_cmd("~/.config/simikir/scripts/nextcloud-
 hl.bind("SUPER + ALT + O", hl.dsp.exec_cmd("libreoffice"))
 hl.bind("SUPER + ALT + P", hl.dsp.exec_cmd("emacsclient -cq --eval \"(sk:run-ipython)\""))
 hl.bind("SUPER + ALT + S", hl.dsp.exec_cmd("spotify"))
+hl.bind("SUPER + ALT + V", hl.dsp.exec_cmd("pavucontrol"))
 hl.bind("SUPER + ALT + W", hl.dsp.exec_cmd("firefox"))
 hl.bind("SUPER + ALT + X", hl.dsp.exec_cmd("noctalia msg wallpaper-random"))
 hl.bind("SUPER + ALT + SHIFT + X", hl.dsp.exec_cmd("~/.config/conky/launch-conky.sh"))
