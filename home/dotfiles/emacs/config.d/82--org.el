@@ -236,6 +236,8 @@ with prefix arg, call `org-return'"
   (defvar sk:org-preview-latex-scale 1.5 "org latex preview scale factor")
   (plist-put org-format-latex-options :scale sk:org-preview-latex-scale)
 
+  (setq org-preview-latex-default-process 'xelatex)
+
   (defun sk:org-preview-latex-scale-set (new-scale)
     "interactively reads a new latex preview scale"
     (interactive "nnew preview scale: ")
@@ -291,6 +293,9 @@ with prefix arg, call `org-return'"
   (setq org-agenda-block-separator "")
   (setq org-agenda-scheduled-leaders '("Scheduled:  " "Sch. %2dd.: "))
   (setq org-agenda-deadline-leaders '("Deadlined:  " "In %2dd.:   " "Past %2dd.: "))
+
+  (setq org-agenda-entry-text-leaders "      > ")
+  (setq org-agenda-entry-text-maxlines 5)
 
   (setq org-duration-format 'h:mm)
   (setq org-agenda-clockreport-parameter-plist '(:link t :maxlevel 10 :formula %))

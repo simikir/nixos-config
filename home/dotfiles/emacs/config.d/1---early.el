@@ -14,6 +14,7 @@
 ; ** package
 (require 'package)
 (setq package-enable-at-startup nil)
+(setq package-install-upgrade-built-in t)
 
 ; ** package-archives
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
