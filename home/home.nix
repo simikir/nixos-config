@@ -9,6 +9,8 @@
   ];
 
   home.packages = with pkgs; [
+    sshfs
+
     grim
     pavucontrol
     networkmanagerapplet
