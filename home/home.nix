@@ -4,6 +4,7 @@
   imports = [
     ./shell.nix
     ./terminal.nix
+    ./llm.nix
     ./browser.nix
     ./dotfiles/default.nix
   ];
@@ -21,6 +22,9 @@
       pandas
       matplotlib
       sympy
+
+      pypdf
+      pdfplumber
     ]))
 
     just

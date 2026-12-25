@@ -10,6 +10,7 @@ in {
     "hypr" = symlinkDotfile "hypr";
     "neofetch" = symlinkDotfile "neofetch";
     "noctalia" = symlinkDotfile "noctalia";
+    "opencode/skills/simikir" = symlinkDotfile "llm-skills";
     "simikir" = symlinkDotfile "simikir";
   };
 
