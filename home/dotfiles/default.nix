@@ -1,14 +1,16 @@
 { config, pkgs, ...}:
 
 let
-  symlinkDotfile = dotfile: config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/home/dotfiles/${dotfile}";
+  symlinkDotfile = dotfile: {
+    source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/home/dotfiles/${dotfile}";
+  };
 in {
   xdg.configFile = {
-    "emacs".source = symlinkDotfile "emacs";
-    "hypr".source = symlinkDotfile "hypr";
-    "neofetch".source = symlinkDotfile "neofetch";
-    "noctalia".source = symlinkDotfile "noctalia";
-    "simikir".source = symlinkDotfile "simikir";
+    "emacs" = symlinkDotfile "emacs";
+    "hypr" = symlinkDotfile "hypr";
+    "neofetch" = symlinkDotfile "neofetch";
+    "noctalia" = symlinkDotfile "noctalia";
+    "simikir" = symlinkDotfile "simikir";
   };
 
 }
